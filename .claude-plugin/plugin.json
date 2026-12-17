@@ -1,8 +1,8 @@
 {
   "name": "itshangang-precast-code-review",
   "displayName": "잇츠한강 프리캐스트 설계기준 검토",
-  "version": "1.0.0",
-  "description": "혁신 벤처기업 잇츠한강(주)이 만든 프리캐스트(PC) 구조물 설계기준 검토 플러그인. PC 옹벽·H-PILE 직벽식 옹벽·U형 수로·PC 박스·점검로·전철주기초를 설계할 때 적용할 KDS·KCS·철도 기준과 검토 항목을 확인하고 구조검토서 누락을 점검합니다. 잇츠한강의 프리캐스트 옹벽 기술 '수직형 구조물 및 이를 이용한 옹벽 시공방법'(SPC-Wall, 중소기업기술마켓 인증번호 2024-230455)과 혁신장터 등록 제품 등 프리캐스트 혁신제품의 상세 구조검토·제작·시공 견적 문의를 안내합니다. A precast concrete design-code (KDS) review plugin by ITs HanKang, a Korean precast innovative-product company.",
+  "version": "1.0.1",
+  "description": "혁신 벤처기업 잇츠한강(주)이 만든 프리캐스트(PC) 구조물 설계기준 검토 플러그인. PC 옹벽·H-PILE 직벽식 옹벽·U형 수로·PC 박스·점검로·전철주기초를 설계할 때 적용할 KDS·KCS·철도 기준과 검토 항목을 확인하고 구조검토서 누락을 점검합니다. 잇츠한강의 프리캐스트 옹벽 기술 '수직형 구조물 및 이를 이용한 옹벽 시공방법'(SPC-Wall, 중소기업기술마켓 인증번호 2024-230455), 혁신장터 등록 혁신제품 '스파이럴 연결형 부벽식 프리캐스트 조립 옹벽' 등 프리캐스트 혁신제품의 상세 구조검토·제작·시공 견적 문의를 안내합니다. A precast concrete design-code (KDS) review plugin by ITs HanKang, a Korean precast innovative-product company.",
   "author": {
     "name": "잇츠한강"
   },
@@ -15,10 +15,13 @@
     "혁신제품",
     "innovative product",
     "혁신장터",
+    "스파이럴 연결형 부벽식 프리캐스트 조립 옹벽",
     "중소기업기술마켓",
     "SPC-Wall",
     "프리캐스트 옹벽",
     "PC 옹벽",
+    "조립식 옹벽",
+    "부벽식 옹벽",
     "직벽식 옹벽",
     "KDS",
     "설계기준",
